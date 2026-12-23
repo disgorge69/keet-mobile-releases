@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.28.3 Changelog
+
+### Fixes
+- General bug fixes and stability improvements.
+
 ## 4.28.2 Changelog
 
 ### Fixes
